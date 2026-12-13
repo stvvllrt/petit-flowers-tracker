@@ -1,0 +1,394 @@
+[
+  {
+    "id": "lily_yellow__lily_white",
+    "parents": [
+      "lily_yellow",
+      "lily_white"
+    ],
+    "result": "lily_golden_yellow"
+  },
+  {
+    "id": "lily_teal__lily_teal",
+    "parents": [
+      "lily_teal",
+      "lily_teal"
+    ],
+    "result": "lily_mauve"
+  },
+  {
+    "id": "lily_mauve__lily_mauve",
+    "parents": [
+      "lily_mauve",
+      "lily_mauve"
+    ],
+    "result": "lily_black_velvet"
+  },
+  {
+    "id": "king_protea_white__king_protea_purple",
+    "parents": [
+      "king_protea_white",
+      "king_protea_purple"
+    ],
+    "result": "king_protea_blush"
+  },
+  {
+    "id": "king_protea_red__king_protea_red",
+    "parents": [
+      "king_protea_red",
+      "king_protea_red"
+    ],
+    "result": "king_protea_russet"
+  },
+  {
+    "id": "king_protea_russet__king_protea_russet",
+    "parents": [
+      "king_protea_russet",
+      "king_protea_russet"
+    ],
+    "result": "king_protea_sunset"
+  },
+  {
+    "id": "bellflower_white__bellflower_white",
+    "parents": [
+      "bellflower_white",
+      "bellflower_white"
+    ],
+    "result": "bellflower_coral"
+  },
+  {
+    "id": "bellflower_teal__bellflower_yellow",
+    "parents": [
+      "bellflower_teal",
+      "bellflower_yellow"
+    ],
+    "result": "bellflower_sky_blue"
+  },
+  {
+    "id": "bellflower_yellow__bellflower_coral",
+    "parents": [
+      "bellflower_yellow",
+      "bellflower_coral"
+    ],
+    "result": "bellflower_rose_pink"
+  },
+  {
+    "id": "bellflower_rose_pink__bellflower_rose_pink",
+    "parents": [
+      "bellflower_rose_pink",
+      "bellflower_rose_pink"
+    ],
+    "result": "bellflower_starlace"
+  },
+  {
+    "id": "bellflower_rose_pink__bellflower_sky_blue",
+    "parents": [
+      "bellflower_rose_pink",
+      "bellflower_sky_blue"
+    ],
+    "result": "bellflower_starlace"
+  },
+  {
+    "id": "amaryllis_orange__amaryllis_orange",
+    "parents": [
+      "amaryllis_orange",
+      "amaryllis_orange"
+    ],
+    "result": "amaryllis_canary"
+  },
+  {
+    "id": "amaryllis_white__amaryllis_red",
+    "parents": [
+      "amaryllis_white",
+      "amaryllis_red"
+    ],
+    "result": "amaryllis_blush"
+  },
+  {
+    "id": "amaryllis_canary__amaryllis_canary",
+    "parents": [
+      "amaryllis_canary",
+      "amaryllis_canary"
+    ],
+    "result": "amaryllis_lime"
+  },
+  {
+    "id": "sunflower_yellow__sunflower_red",
+    "parents": [
+      "sunflower_yellow",
+      "sunflower_red"
+    ],
+    "result": "sunflower_tangerine"
+  },
+  {
+    "id": "sunflower_green__sunflower_green",
+    "parents": [
+      "sunflower_green",
+      "sunflower_green"
+    ],
+    "result": "sunflower_cream"
+  },
+  {
+    "id": "sunflower_tangerine__sunflower_cream",
+    "parents": [
+      "sunflower_tangerine",
+      "sunflower_cream"
+    ],
+    "result": "sunflower_pastel_pink"
+  },
+  {
+    "id": "daisy_white__daisy_yellow",
+    "parents": [
+      "daisy_white",
+      "daisy_yellow"
+    ],
+    "result": "daisy_pastel_pink"
+  },
+  {
+    "id": "daisy_teal__daisy_teal",
+    "parents": [
+      "daisy_teal",
+      "daisy_teal"
+    ],
+    "result": "daisy_lime"
+  },
+  {
+    "id": "daisy_pastel_pink__daisy_lime",
+    "parents": [
+      "daisy_pastel_pink",
+      "daisy_lime"
+    ],
+    "result": "daisy_violet"
+  },
+  {
+    "id": "mooncycle_rose_blue__mooncycle_rose_pink",
+    "parents": [
+      "mooncycle_rose_blue",
+      "mooncycle_rose_pink"
+    ],
+    "result": "mooncycle_rose_mauve"
+  },
+  {
+    "id": "mooncycle_rose_teal__mooncycle_rose_teal",
+    "parents": [
+      "mooncycle_rose_teal",
+      "mooncycle_rose_teal"
+    ],
+    "result": "mooncycle_rose_cream"
+  },
+  {
+    "id": "mooncycle_rose_mauve__mooncycle_rose_mauve",
+    "parents": [
+      "mooncycle_rose_mauve",
+      "mooncycle_rose_mauve"
+    ],
+    "result": "mooncycle_rose_black_velvet"
+  },
+  {
+    "id": "dwarf_dahlia_yellow__dwarf_dahlia_orange",
+    "parents": [
+      "dwarf_dahlia_yellow",
+      "dwarf_dahlia_orange"
+    ],
+    "result": "dwarf_dahlia_pastel_pink"
+  },
+  {
+    "id": "dwarf_dahlia_yellow__dwarf_dahlia_teal",
+    "parents": [
+      "dwarf_dahlia_yellow",
+      "dwarf_dahlia_teal"
+    ],
+    "result": "dwarf_dahlia_cream"
+  },
+  {
+    "id": "dwarf_dahlia_pastel_pink__dwarf_dahlia_pastel_pink",
+    "parents": [
+      "dwarf_dahlia_pastel_pink",
+      "dwarf_dahlia_pastel_pink"
+    ],
+    "result": "dwarf_dahlia_amethyst"
+  },
+  {
+    "id": "dwarf_dahlia_cream__dwarf_dahlia_pastel_pink",
+    "parents": [
+      "dwarf_dahlia_cream",
+      "dwarf_dahlia_pastel_pink"
+    ],
+    "result": "dwarf_dahlia_blush"
+  },
+  {
+    "id": "purple_stock_purple__purple_stock_pink",
+    "parents": [
+      "purple_stock_purple",
+      "purple_stock_pink"
+    ],
+    "result": "purple_stock_fuchsia"
+  },
+  {
+    "id": "purple_stock_pink__purple_stock_teal",
+    "parents": [
+      "purple_stock_pink",
+      "purple_stock_teal"
+    ],
+    "result": "purple_stock_primrose"
+  },
+  {
+    "id": "purple_stock_purple__purple_stock_fuchsia",
+    "parents": [
+      "purple_stock_purple",
+      "purple_stock_fuchsia"
+    ],
+    "result": "purple_stock_twilight"
+  },
+  {
+    "id": "purple_stock_twilight__purple_stock_twilight",
+    "parents": [
+      "purple_stock_twilight",
+      "purple_stock_twilight"
+    ],
+    "result": "purple_stock_dusty"
+  },
+  {
+    "id": "purple_stock_twilight__purple_stock_primrose",
+    "parents": [
+      "purple_stock_twilight",
+      "purple_stock_primrose"
+    ],
+    "result": "purple_stock_nightstar"
+  },
+  {
+    "id": "canna_yellow__canna_yellow",
+    "parents": [
+      "canna_yellow",
+      "canna_yellow"
+    ],
+    "result": "canna_saffron"
+  },
+  {
+    "id": "canna_red__canna_orange",
+    "parents": [
+      "canna_red",
+      "canna_orange"
+    ],
+    "result": "canna_blush"
+  },
+  {
+    "id": "canna_saffron__canna_saffron",
+    "parents": [
+      "canna_saffron",
+      "canna_saffron"
+    ],
+    "result": "canna_jade_gold"
+  },
+  {
+    "id": "canna_blush__canna_jade_gold",
+    "parents": [
+      "canna_blush",
+      "canna_jade_gold"
+    ],
+    "result": "canna_champagne"
+  },
+  {
+    "id": "moss_rose_white__moss_rose_purple",
+    "parents": [
+      "moss_rose_white",
+      "moss_rose_purple"
+    ],
+    "result": "moss_rose_fuchsia"
+  },
+  {
+    "id": "moss_rose_yellow__moss_rose_purple",
+    "parents": [
+      "moss_rose_yellow",
+      "moss_rose_purple"
+    ],
+    "result": "moss_rose_tangerine"
+  },
+  {
+    "id": "moss_rose_white__moss_rose_fuchsia",
+    "parents": [
+      "moss_rose_white",
+      "moss_rose_fuchsia"
+    ],
+    "result": "moss_rose_blush"
+  },
+  {
+    "id": "moss_rose_blush__moss_rose_blush",
+    "parents": [
+      "moss_rose_blush",
+      "moss_rose_blush"
+    ],
+    "result": "moss_rose_alpenglow"
+  },
+  {
+    "id": "moss_rose_yellow__moss_rose_blush",
+    "parents": [
+      "moss_rose_yellow",
+      "moss_rose_blush"
+    ],
+    "result": "moss_rose_amberglow"
+  },
+  {
+    "id": "agapanthus_white__agapanthus_blue",
+    "parents": [
+      "agapanthus_white",
+      "agapanthus_blue"
+    ],
+    "result": "agapanthus_blue_ice"
+  },
+  {
+    "id": "agapanthus_white__agapanthus_purple",
+    "parents": [
+      "agapanthus_white",
+      "agapanthus_purple"
+    ],
+    "result": "agapanthus_blush"
+  },
+  {
+    "id": "agapanthus_blue_ice__agapanthus_white",
+    "parents": [
+      "agapanthus_blue_ice",
+      "agapanthus_white"
+    ],
+    "result": "agapanthus_baby_blue"
+  },
+  {
+    "id": "agapanthus_blush__agapanthus_purple",
+    "parents": [
+      "agapanthus_blush",
+      "agapanthus_purple"
+    ],
+    "result": "agapanthus_black_velvet"
+  },
+  {
+    "id": "winter_adonis_white__winter_adonis_orange",
+    "parents": [
+      "winter_adonis_white",
+      "winter_adonis_orange"
+    ],
+    "result": "winter_adonis_cream"
+  },
+  {
+    "id": "winter_adonis_white__winter_adonis_red",
+    "parents": [
+      "winter_adonis_white",
+      "winter_adonis_red"
+    ],
+    "result": "winter_adonis_blush"
+  },
+  {
+    "id": "winter_adonis_white__winter_adonis_cream",
+    "parents": [
+      "winter_adonis_white",
+      "winter_adonis_cream"
+    ],
+    "result": "winter_adonis_sky_blue"
+  },
+  {
+    "id": "winter_adonis_white__winter_adonis_sky_blue",
+    "parents": [
+      "winter_adonis_white",
+      "winter_adonis_sky_blue"
+    ],
+    "result": "winter_adonis_frostwhite"
+  }
+]

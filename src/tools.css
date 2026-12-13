@@ -1,0 +1,578 @@
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+dialog {
+  background: var(--paper);
+  color: inherit;
+  border: none;
+  border-radius: 24px;
+  padding: 0;
+  width: min(480px, 95vw);
+  max-width: 96vw;
+  max-height: 90dvh;
+  box-shadow: 0 12px 70px #312c2155;
+}
+dialog.wide {
+  width: min(720px, 95vw);
+}
+dialog::backdrop {
+  background: #302c23a6;
+}
+.dialog-body {
+  padding: 24px;
+}
+.dialog-body h3 {
+  margin: 18px 0 7px;
+}
+.heading {
+  margin-bottom: 15px;
+}
+.heading h2 {
+  font-size: 23px;
+}
+.row,
+.detail,
+.plant,
+.recipe,
+.buttons,
+.check,
+.primary,
+.light,
+.link,
+.tabs,
+.picks button,
+.formula,
+.choice,
+.tile,
+.branch,
+.disc,
+.siblings,
+.goal-body,
+.parents {
+  display: flex;
+  align-items: center;
+}
+.row,
+.plant,
+.recipe {
+  justify-content: space-between;
+  gap: 12px;
+}
+.buttons,
+.row,
+.plant {
+  flex-wrap: wrap;
+}
+.buttons,
+.check,
+.primary,
+.light,
+.link {
+  gap: 7px;
+}
+.primary,
+.light,
+.link,
+.legend,
+.status {
+  font-size: 14px;
+  font-weight: 850;
+}
+.primary,
+.light,
+.legend,
+.status {
+  border-radius: 24px;
+  padding: 11px 16px;
+}
+.primary,
+.light {
+  justify-content: center;
+  min-height: 40px;
+}
+.primary {
+  color: #fffdf1;
+  background: #5d7e40;
+}
+.light {
+  background: #eee9d9;
+}
+.light img {
+  width: 26px;
+  height: 26px;
+}
+.link {
+  color: #577d3b;
+  justify-content: center;
+  padding: 6px 0;
+}
+.light:hover,
+.primary:hover,
+.link:hover {
+  filter: brightness(0.93);
+}
+.check {
+  margin: 10px 0;
+}
+.check input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--leaf);
+}
+.detail {
+  gap: 16px;
+}
+.detail h3 {
+  margin-top: 0;
+}
+.danger,
+.warn {
+  color: #a24533;
+}
+.file-actions,
+.picks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+  margin: 15px 0;
+}
+.file-actions button {
+  padding: 10px;
+  font-size: 13px;
+}
+.picks {
+  max-height: 56dvh;
+  overflow: auto;
+  align-content: start;
+  margin-bottom: 0;
+}
+.picks button {
+  text-align: left;
+  gap: 9px;
+  padding: 8px;
+  border-radius: 15px;
+  background: #f3efdf;
+  font-size: 14px;
+}
+.picks button:hover {
+  background: #ebe5ce;
+}
+.picks strong {
+  margin-left: auto;
+}
+.picks small {
+  font-size: 12px;
+  margin-top: 3px;
+}
+.end {
+  margin-top: 22px;
+  justify-content: center;
+}
+.toast {
+  position: fixed;
+  bottom: 22px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--dark);
+  color: white;
+  padding: 13px 22px;
+  border-radius: 28px;
+  max-width: 94vw;
+  width: max-content;
+  text-align: center;
+  pointer-events: none;
+  z-index: 5;
+}
+.preview {
+  background: var(--sand);
+  padding: 15px;
+  border-radius: 16px;
+}
+.disc {
+  width: 50px;
+  height: 50px;
+  justify-content: center;
+  flex: none;
+  border-radius: 50%;
+}
+.disc img {
+  width: 85%;
+  height: 85%;
+}
+.tile,
+.choice,
+.branch,
+.parents {
+  flex-direction: column;
+  text-align: center;
+  gap: 4px;
+  justify-content: center;
+}
+.tile {
+  border-radius: 15px;
+  padding: 6px;
+  max-width: 196px;
+  overflow-wrap: anywhere;
+  display: inline-flex;
+}
+.tile:hover,
+.choice:hover {
+  background: #6252270d;
+}
+.tile .disc,
+.choice .disc,
+.disc.big {
+  width: 105px;
+  height: 105px;
+  margin-bottom: 5px;
+}
+.tile.small {
+  font-size: 14px;
+  max-width: 155px;
+}
+.tile.small .disc {
+  width: 65px;
+  height: 65px;
+}
+.parents {
+  background: #f4f0e2;
+  border-radius: 18px;
+  margin: 8px 0;
+  padding: 12px;
+  gap: 8px;
+}
+.parents .formula {
+  gap: 5px;
+}
+.panel,
+.empty {
+  padding: 24px;
+  margin-bottom: 18px;
+}
+.empty {
+  text-align: center;
+  padding: 48px 18px;
+}
+.empty img {
+  width: 108px;
+  margin: 0 auto 15px;
+}
+.empty .light {
+  margin: 14px auto 0;
+}
+.tabs {
+  gap: 5px;
+  margin: 0 auto 18px;
+  padding: 5px;
+  background: #ddd7c3;
+  border-radius: 30px;
+  width: fit-content;
+}
+.tabs button {
+  padding: 13px 21px;
+  border-radius: 28px;
+  font-size: 16px;
+  font-weight: 850;
+}
+.tabs .active {
+  background: var(--band);
+  color: var(--paper);
+}
+.tabs button:hover:not(.active) {
+  background: #ffffff55;
+}
+.center {
+  text-align: center;
+  justify-content: center;
+}
+.center .buttons {
+  justify-content: center;
+}
+.formula {
+  justify-content: center;
+  gap: 16px;
+}
+.formula > *:not(svg) {
+  flex: 1;
+}
+.big-formula {
+  max-width: 830px;
+  margin: 25px auto 28px;
+}
+.choice {
+  padding: 10px 5px;
+  max-width: 196px;
+  width: 100%;
+  margin: auto;
+  border-radius: 18px;
+  font-weight: 900;
+  gap: 10px;
+  display: inline-flex;
+}
+.choice .disc {
+  background: #f2eedf;
+  border: 2px dashed #cbc3aa;
+  font-size: 28px;
+  color: #8f8369;
+}
+.outcome,
+.recipe,
+.route,
+.plant {
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
+  margin-top: 15px;
+}
+.outcome .buttons,
+.recipe .buttons,
+.goal-body .buttons {
+  margin-top: 12px;
+}
+.recipe {
+  justify-content: space-around;
+  text-align: center;
+}
+.recipe .formula {
+  flex: 1;
+  max-width: 600px;
+}
+.recipe .buttons {
+  justify-content: center;
+}
+.ok,
+.warn {
+  display: block;
+  font-size: 14px;
+  font-weight: 850;
+  margin: 5px auto;
+}
+.ok,
+.status {
+  color: var(--leaf);
+}
+.status {
+  background: #e5efce;
+  padding: 8px 13px;
+}
+.route {
+  padding-bottom: 10px;
+}
+.branch {
+  min-width: 0;
+  margin: 6px auto;
+  gap: 0;
+  position: relative;
+}
+.arm {
+  width: 100%;
+  max-width: 760px;
+}
+.siblings {
+  justify-content: center;
+  align-items: flex-end;
+  position: relative;
+  padding-bottom: 17px;
+}
+.siblings > .branch {
+  flex: 1;
+  margin: 0;
+  padding-bottom: 18px;
+  max-width: 50%;
+}
+.siblings > .branch:only-child {
+  max-width: 100%;
+}
+.siblings > .branch {
+  flex-basis: 0;
+  flex-grow: var(--weight);
+  max-width: none;
+}
+.siblings > .branch:before,
+.siblings:after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  height: 17px;
+  left: 50%;
+  border-left: 2px solid #afa78e;
+}
+.siblings:after {
+  left: var(--joint, 50%);
+}
+.siblings > .branch:not(:only-child):before {
+  width: 50%;
+  border-bottom: 2px solid #afa78e;
+}
+.siblings > .branch:nth-child(2):before {
+  left: 0;
+  border-left: none;
+  border-right: 2px solid #afa78e;
+}
+.tag {
+  border-radius: 14px;
+  background: #efe9d4;
+  padding: 4px 8px;
+  font-size: 12px;
+}
+.enough {
+  color: #426526;
+  background: #e1efc9;
+}
+.ready {
+  color: #31649c;
+  background: #d9ecf8;
+}
+.missing {
+  background: #fbe0d5;
+  color: #9e4d32;
+}
+.steps {
+  background: #eee2fa;
+  color: #745095;
+}
+.title {
+  margin: 20px 0 14px;
+}
+.goal-body {
+  justify-content: space-evenly;
+  gap: 25px;
+  margin-top: 15px;
+}
+.goal-body progress {
+  margin: 10px auto 15px;
+}
+.routes {
+  width: 56%;
+}
+.routes .link {
+  margin: 0 auto;
+}
+.plant {
+  margin-top: 10px;
+  padding: 15px 0;
+}
+@media (max-width: 850px) {
+  .recipe,
+  .goal-body {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .routes {
+    width: 100%;
+  }
+  .tabs button {
+    font-size: 14px;
+    padding: 12px;
+  }
+}
+@media (max-width: 650px) {
+  .dialog-body,
+  .panel {
+    padding: 15px;
+  }
+  .panel {
+    border-radius: 17px;
+  }
+  .buttons,
+  .row {
+    gap: 6px;
+  }
+  .heading h2,
+  .panel h2,
+  .title h2 {
+    font-size: 18px;
+  }
+  .primary,
+  .light {
+    font-size: 13px;
+    padding: 9px 12px;
+  }
+  .picks,
+  .file-actions {
+    grid-template-columns: 1fr;
+  }
+  .formula {
+    gap: 3px;
+  }
+  .formula > svg {
+    width: 15px;
+  }
+  .tile,
+  .tile.small,
+  .choice {
+    padding: 4px 2px;
+    font-size: 12px;
+  }
+  .tile .disc,
+  .tile.small .disc,
+  .choice .disc {
+    width: 60px;
+    height: 60px;
+  }
+  .tile small,
+  .tile .link,
+  .tag {
+    font-size: 11px;
+  }
+  .tag {
+    padding: 4px;
+  }
+  .siblings .siblings .tile.small .disc {
+    width: 45px;
+    height: 45px;
+  }
+  .siblings .siblings .tile.small {
+    font-size: 12px;
+  }
+  .branch .tag {
+    font-size: 10px;
+    padding: 3px 4px;
+  }
+  .branch .tile {
+    max-width: 100%;
+  }
+  .branch .tile small {
+    font-size: 11px;
+  }
+  .branch .tile b {
+    overflow-wrap: normal;
+  }
+  .branch .tile {
+    gap: 2px;
+  }
+  .branch .tile .disc {
+    margin-bottom: 2px;
+  }
+  .big-formula {
+    align-items: flex-start;
+  }
+  .choice {
+    gap: 5px;
+  }
+  .tabs {
+    border-radius: 18px;
+    width: 100%;
+  }
+  .tabs button {
+    padding: 10px 3px;
+    flex: 1;
+    font-size: 12px;
+    border-radius: 15px;
+    min-height: 48px;
+  }
+  .tile .disc.big,
+  .disc.big {
+    width: 85px;
+    height: 85px;
+  }
+  .status {
+    font-size: 12px;
+  }
+  .goal .row .round {
+    width: 34px;
+    height: 34px;
+  }
+  .goal-body .center .tile {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+Petit-Planet.html
+.tmp/
+*.zip
+*.log
+.DS_Store
+.vscode/
+.env*
+
